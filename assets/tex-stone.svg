@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <filter id="stone" color-interpolation-filters="linearRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65 0.8" numOctaves="4" seed="12" stitchTiles="stitch" result="noise"/>
+    <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+    <feColorMatrix in="gray" type="matrix"
+      values="0 0 0 0 0.08
+              0 0 0 0 0.08
+              0 0 0 0 0.1
+              0 0 0 -3 2.2" result="darkened"/>
+  </filter>
+  <rect width="512" height="512" fill="#0d0d0d"/>
+  <rect width="512" height="512" filter="url(#stone)" fill="#aaa"/>
+</svg>

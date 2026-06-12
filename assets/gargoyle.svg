@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#c9a84c">
+  <!-- Gargoyle perched on a ledge — stylised grotesque silhouette -->
+  <rect x="14" y="86" width="72" height="6"/>
+  <path d="M42 86C30 70 33 52 49 48C41 58 45 74 54 80C60 84 62 86 62 86Z"/>
+  <path d="M49 48C44 40 49 31 60 31C57 26 62 23 64 28C66 22 71 25 68 32C77 34 78 45 71 51C66 55 55 55 49 48Z"/>
+  <path d="M45 44L33 42L46 49Z"/>
+  <path d="M62 50C78 45 90 55 87 73C82 64 73 60 65 64C72 57 65 55 61 59Z"/>
+</svg>

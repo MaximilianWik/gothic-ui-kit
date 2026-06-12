@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gothic UI Kit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ═══════════════ SHARED SVG DEFS ═══════════════ -->
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+  <defs>
+    <symbol id="tracery-corner" viewBox="0 0 80 80" fill="none" stroke="currentColor">
+      <path d="M5 66 L5 5 L66 5" stroke-width="1.4" opacity="0.4"/>
+      <path d="M5 66 Q5 5 66 5" stroke-width="2"/>
+      <path d="M5 42 Q5 5 42 5" stroke-width="2"/>
+      <circle cx="17" cy="17" r="6" stroke-width="1.8"/>
+      <circle cx="31" cy="11" r="3.6" stroke-width="1.6"/>
+      <circle cx="11" cy="31" r="3.6" stroke-width="1.6"/>
+      <circle cx="5"  cy="66" r="3"   stroke-width="1.5"/>
+      <circle cx="66" cy="5"  r="3"   stroke-width="1.5"/>
+      <circle cx="5"  cy="5"  r="2"   fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="fleur" viewBox="0 0 64 80" fill="currentColor">
+      <path d="M32 2C26 16 26 28 32 40C38 28 38 16 32 2Z"/>
+      <path d="M32 30C20 20 8 24 10 38C12 48 24 46 32 40Z"/>
+      <path d="M32 30C44 20 56 24 54 38C52 48 40 46 32 40Z"/>
+      <rect x="20" y="40" width="24" height="5" rx="1"/>
+      <path d="M32 45C28 57 20 63 24 73C26 67 30 65 32 69C34 65 38 67 40 73C44 63 36 57 32 45Z"/>
+    </symbol>
+    <symbol id="rose-window" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.1">
+      <circle cx="100" cy="100" r="96"/>
+      <circle cx="100" cy="100" r="78"/>
+      <circle cx="100" cy="100" r="34"/>
+      <line x1="100" y1="66" x2="100" y2="22"/>
+      <line x1="100" y1="134" x2="100" y2="178"/>
+      <line x1="66"  y1="100" x2="22"  y2="100"/>
+      <line x1="134" y1="100" x2="178" y2="100"/>
+      <line x1="77"  y1="77"  x2="44"  y2="44"/>
+      <line x1="123" y1="77"  x2="156" y2="44"/>
+      <line x1="77"  y1="123" x2="44"  y2="156"/>
+      <line x1="123" y1="123" x2="156" y2="156"/>
+      <line x1="87"  y1="69"  x2="72"  y2="33"/>
+      <line x1="113" y1="69"  x2="128" y2="33"/>
+      <line x1="87"  y1="131" x2="72"  y2="167"/>
+      <line x1="113" y1="131" x2="128" y2="167"/>
+      <circle cx="100" cy="22"  r="8.5"/>
+      <circle cx="100" cy="178" r="8.5"/>
+      <circle cx="22"  cy="100" r="8.5"/>
+      <circle cx="178" cy="100" r="8.5"/>
+      <circle cx="50"  cy="50"  r="7"/>
+      <circle cx="150" cy="50"  r="7"/>
+      <circle cx="50"  cy="150" r="7"/>
+      <circle cx="150" cy="150" r="7"/>
+      <circle cx="78"  cy="26"  r="5.5"/>
+      <circle cx="122" cy="26"  r="5.5"/>
+      <circle cx="78"  cy="174" r="5.5"/>
+      <circle cx="122" cy="174" r="5.5"/>
+      <circle cx="100" cy="100" r="12"/>
+      <circle cx="100" cy="100" r="3.5" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="quatrefoil" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4">
+      <circle cx="50" cy="30" r="20"/>
+      <circle cx="50" cy="70" r="20"/>
+      <circle cx="30" cy="50" r="20"/>
+      <circle cx="70" cy="50" r="20"/>
+      <circle cx="50" cy="50" r="3.5" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="portcullis" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+      <path d="M3 9Q3 3 12 3Q21 3 21 9"/>
+      <path d="M7 9V20M12 6V21.5M17 9V20"/>
+      <path d="M4 12H20M4 16H20"/>
+      <path d="M7 20V22M12 21.5V23.5M17 20V22"/>
+    </symbol>
+    <symbol id="gargoyle" viewBox="0 0 100 100" fill="currentColor">
+      <rect x="14" y="86" width="72" height="6"/>
+      <path d="M42 86C30 70 33 52 49 48C41 58 45 74 54 80C60 84 62 86 62 86Z"/>
+      <path d="M49 48C44 40 49 31 60 31C57 26 62 23 64 28C66 22 71 25 68 32C77 34 78 45 71 51C66 55 55 55 49 48Z"/>
+      <path d="M45 44L33 42L46 49Z"/>
+      <path d="M62 50C78 45 90 55 87 73C82 64 73 60 65 64C72 57 65 55 61 59Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ═══════════════ KIT WRAP ═══════════════ -->
+<div class="kit-wrap">
+
+  <!-- HERO -->
+  <header class="kit-hero">
+    <h1>Gothic UI Kit</h1>
+    <p>"From Hell meets high-end editorial — oppressive but elegant."</p>
+    <div class="color-row" style="margin-top:2rem">
+      <div class="swatch"><i style="background:#0D0D0D"></i><span>#0D0D0D</span></div>
+      <div class="swatch"><i style="background:#1A1A2E"></i><span>#1A1A2E</span></div>
+      <div class="swatch"><i style="background:#6B0F1A"></i><span>#6B0F1A</span></div>
+      <div class="swatch"><i style="background:#C9A84C"></i><span>#C9A84C</span></div>
+      <div class="swatch"><i style="background:#E8E2D0"></i><span>#E8E2D0</span></div>
+    </div>
+  </header>
+
+  <!-- 1. NAVIGATION -->
+  <section class="spec-section">
+    <div class="spec-label">Navigation</div>
+    <nav class="gk-nav" style="border-radius:0">
+      <div class="gk-nav__logo">
+        <svg width="22" height="22"><use href="#quatrefoil"/></svg>
+        GRIMOIRE
+      </div>
+      <ul class="gk-nav__links">
+        <li class="gk-nav__link active">The Gallery</li>
+        <li class="gk-nav__link">The Order</li>
+        <li class="gk-nav__link">The Rites</li>
+        <li class="gk-nav__link">The Relics</li>
+      </ul>
+      <button class="gk-nav__toggle" aria-label="Menu" style="display:block">
+        <svg width="28" height="28"><use href="#portcullis"/></svg>
+      </button>
+    </nav>
+  </section>
+
+  <!-- 2. CORNER ORNAMENTS -->
+  <section class="spec-section">
+    <div class="spec-label">Corner Ornaments</div>
+    <div class="grid-3">
+      <div class="tile tile--tall">
+        <div class="corner-wrap" style="width:120px;height:120px;border:1px solid rgba(201,168,76,.2)">
+          <svg class="corner corner-tl" width="44" height="44"><use href="#tracery-corner" color="var(--gold)"/></svg>
+          <svg class="corner corner-tr" width="44" height="44" style="transform:scaleX(-1)"><use href="#tracery-corner" color="var(--gold)"/></svg>
+          <svg class="corner corner-bl" width="44" height="44" style="transform:scaleY(-1)"><use href="#tracery-corner" color="var(--gold)"/></svg>
+          <svg class="corner corner-br" width="44" height="44" style="transform:scale(-1)"><use href="#tracery-corner" color="var(--gold)"/></svg>
+          <span style="font-family:'Cinzel',serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ash)">MD · 44px</span>
+        </div>
+        <div class="tile-cap">Hover to glow</div>
+      </div>
+      <div class="tile tile--tall">
+        <div class="corner-wrap" style="width:64px;height:64px;border:1px solid rgba(201,168,76,.2)">
+          <svg class="corner corner-tl" width="22" height="22"><use href="#tracery-corner" color="var(--gold)"/></svg>
+          <svg class="corner corner-tr" width="22" height="22" style="transform:scaleX(-1)"><use href="#tracery-corner" color="var(--gold)"/></svg>
+          <svg class="corner corner-bl" width="22" height="22" style="transform:scaleY(-1)"><use href="#tracery-corner" color="var(--gold)"/></svg>
+          <svg class="corner corner-br" width="22" height="22" style="transform:scale(-1)"><use href="#tracery-corner" color="var(--gold)"/></svg>
+        </div>
+        <div class="tile-cap">SM · 22px</div>
+      </div>
+      <div class="tile tile--tall">
+        <div class="corner-wrap" style="width:180px;height:180px;border:1px solid rgba(201,168,76,.2)">
+          <svg class="corner corner-tl" width="72" height="72"><use href="#tracery-corner" color="var(--gold)"/></svg>
+          <svg class="corner corner-tr" width="72" height="72" style="transform:scaleX(-1)"><use href="#tracery-corner" color="var(--gold)"/></svg>
+          <svg class="corner corner-bl" width="72" height="72" style="transform:scaleY(-1)"><use href="#tracery-corner" color="var(--gold)"/></svg>
+          <svg class="corner corner-br" width="72" height="72" style="transform:scale(-1)"><use href="#tracery-corner" color="var(--gold)"/></svg>
+        </div>
+        <div class="tile-cap">LG · 72px</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. DIVIDERS -->
+  <section class="spec-section">
+    <div class="spec-label">Dividers &amp; Separators</div>
+    <div style="display:flex;flex-direction:column;gap:2rem;padding:2rem;background:rgba(26,26,46,.3);border:1px solid rgba(201,168,76,.13)">
+      <!-- Rose window -->
+      <div>
+        <div class="gk-divider">
+          <span class="gk-divider__line"></span>
+          <svg class="gk-divider__center" width="44" height="44"><use href="#rose-window" color="var(--gold)"/></svg>
+          <span class="gk-divider__line gk-divider__line--r"></span>
+        </div>
+        <p style="text-align:center;font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);margin:.75rem 0 0">Rose Window</p>
+      </div>
+      <!-- Fleur-de-lis -->
+      <div>
+        <div class="gk-divider">
+          <span class="gk-divider__line"></span>
+          <svg style="transform:scaleX(-1);color:var(--gold-dim)" width="18" height="22"><use href="#fleur"/></svg>
+          <span style="display:block;width:8px;height:8px;background:var(--blood);transform:rotate(45deg);flex-shrink:0"></span>
+          <svg style="color:var(--gold-dim)" width="18" height="22"><use href="#fleur"/></svg>
+          <span class="gk-divider__line gk-divider__line--r"></span>
+        </div>
+        <p style="text-align:center;font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);margin:.75rem 0 0">Fleur-de-lis</p>
+      </div>
+      <!-- Diamond chain -->
+      <div>
+        <div class="gk-divider-diamond"></div>
+        <p style="text-align:center;font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);margin:.75rem 0 0">Diamond Chain</p>
+      </div>
+      <!-- Quatrefoil -->
+      <div>
+        <div class="gk-divider">
+          <span class="gk-divider__line"></span>
+          <svg class="gk-divider__center" width="22" height="22"><use href="#quatrefoil" color="var(--blood)"/></svg>
+          <span class="gk-divider__line gk-divider__line--r"></span>
+        </div>
+        <p style="text-align:center;font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);margin:.75rem 0 0">Quatrefoil</p>
+      </div>
+    </div>
+    <!-- Vertical column -->
+    <div class="grid-2" style="margin-top:1.5rem">
+      <div class="tile tile--tall">
+        <div class="gk-divider-column" style="height:140px">
+          <svg viewBox="0 0 24 18" width="24" height="18" fill="none" stroke="var(--gold-dim)" stroke-width="1.3">
+            <path d="M2 17L2 11Q2 4 6 4Q3 9 8 9M22 17L22 11Q22 4 18 4Q21 9 16 9"/>
+            <rect x="4" y="1" width="16" height="3"/>
+          </svg>
+          <div class="gk-divider-column__shaft"></div>
+          <svg viewBox="0 0 24 16" width="24" height="16" fill="none" stroke="var(--gold-dim)" stroke-width="1.3">
+            <rect x="3" y="2" width="18" height="3"/>
+            <rect x="1" y="9" width="22" height="5"/>
+          </svg>
+        </div>
+        <div class="tile-cap">Ribbed Column — vertical divider</div>
+      </div>
+      <div class="tile tile--tall">
+        <div class="crenellation" style="width:100%;color:var(--gold)"></div>
+        <div class="tile-cap">Crenellation strip — battlement border</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BUTTONS -->
+  <section class="spec-section">
+    <div class="spec-label">Buttons</div>
+    <div class="grid-3">
+      <div class="tile tile--tall">
+        <a class="gk-btn" href="#">Invoke the Rite</a>
+        <div class="tile-cap">Primary · pointed-arch · gold glow</div>
+      </div>
+      <div class="tile tile--tall">
+        <a class="gk-btn gk-btn--destructive" href="#">Condemn</a>
+        <div class="tile-cap">Destructive · blood red</div>
+      </div>
+      <div class="tile tile--tall">
+        <button class="gk-btn--icon" aria-label="Rose window action">
+          <svg class="frame" viewBox="0 0 200 200"><use href="#rose-window"/></svg>
+          <svg width="20" height="20" fill="none" stroke="var(--gold)" stroke-width="1.6" style="position:relative;z-index:1">
+            <path d="M10 5v10M5 10h10"/>
+          </svg>
+        </button>
+        <div class="tile-cap">Icon button · rose-window frame</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CARDS -->
+  <section class="spec-section">
+    <div class="spec-label">Cards</div>
+    <div class="grid-2">
+      <div class="gk-card">
+        <div class="gk-card__header" style="height:110px">
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#1a1a2e,#6b0f1a33);"></div>
+        </div>
+        <svg class="corner corner-tl" width="28" height="28"><use href="#tracery-corner" color="var(--gold-dim)"/></svg>
+        <svg class="corner corner-tr" width="28" height="28" style="transform:scaleX(-1)"><use href="#tracery-corner" color="var(--gold-dim)"/></svg>
+        <svg class="corner corner-bl" width="28" height="28" style="transform:scaleY(-1)"><use href="#tracery-corner" color="var(--gold-dim)"/></svg>
+        <svg class="corner corner-br" width="28" height="28" style="transform:scale(-1)"><use href="#tracery-corner" color="var(--gold-dim)"/></svg>
+        <div class="gk-card__body">
+          <h3 class="gk-card__title">The Reliquary</h3>
+          <p class="gk-card__text">Tracery corners, stained-glass header overlay, pointed-arch clip. Hover to illuminate the filigree.</p>
+          <a class="gk-btn" href="#" style="margin-top:1.2rem;font-size:.65rem;padding:.9rem 1.8rem .7rem">Examine relic</a>
+        </div>
+      </div>
+      <div class="gk-card">
+        <div class="gk-card__header" style="height:110px">
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#131325,#0d0d0d);"></div>
+        </div>
+        <svg class="corner corner-tl" width="28" height="28"><use href="#tracery-corner" color="var(--gold-dim)"/></svg>
+        <svg class="corner corner-tr" width="28" height="28" style="transform:scaleX(-1)"><use href="#tracery-corner" color="var(--gold-dim)"/></svg>
+        <svg class="corner corner-bl" width="28" height="28" style="transform:scaleY(-1)"><use href="#tracery-corner" color="var(--gold-dim)"/></svg>
+        <svg class="corner corner-br" width="28" height="28" style="transform:scale(-1)"><use href="#tracery-corner" color="var(--gold-dim)"/></svg>
+        <div class="gk-card__body">
+          <h3 class="gk-card__title">The Scriptorium</h3>
+          <p class="gk-card__text">Every card shares the same gothic-corner system. Border colour intensifies on hover.</p>
+          <a class="gk-btn gk-btn--destructive" href="#" style="margin-top:1.2rem;font-size:.65rem;padding:.9rem 1.8rem .7rem">Destroy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FORM -->
+  <section class="spec-section">
+    <div class="spec-label">Form Inputs</div>
+    <div class="grid-2">
+      <div class="tile tile--tall" style="align-items:stretch">
+        <div style="width:100%;display:flex;flex-direction:column;gap:1.5rem">
+          <div class="gk-field">
+            <label>Petitioner&rsquo;s Name</label>
+            <input type="text" placeholder="Enter your name">
+            <svg class="gargoyle" viewBox="0 0 100 100"><use href="#gargoyle"/></svg>
+          </div>
+          <div class="gk-field">
+            <label>Blood Oath</label>
+            <input type="email" placeholder="your@covenant.com">
+            <svg class="gargoyle" viewBox="0 0 100 100"><use href="#gargoyle"/></svg>
+          </div>
+          <div class="gk-field">
+            <label>Confession (optional)</label>
+            <textarea rows="3" placeholder="Speak your transgression…"></textarea>
+            <svg class="gargoyle" viewBox="0 0 100 100"><use href="#gargoyle"/></svg>
+          </div>
+        </div>
+        <div class="tile-cap">Click to focus — gold glow + gargoyle watermark</div>
+      </div>
+      <div class="tile tile--tall" style="align-items:stretch">
+        <div style="width:100%;display:flex;flex-direction:column;gap:1.5rem">
+          <label class="gk-check">
+            <input type="checkbox" id="c1">
+            <span class="gk-check__box" onclick="this.previousElementSibling.click();var c=this.previousElementSibling;this.style.color=c.checked?'var(--gold)':'';this.style.borderColor=c.checked?'var(--gold)':''">&#x2767;</span>
+            <span class="gk-check__label">I bind myself to the covenant.</span>
+          </label>
+          <label class="gk-check">
+            <input type="checkbox" id="c2" checked>
+            <span class="gk-check__box" style="border-color:var(--gold);color:var(--gold);box-shadow:var(--glow)">&#x2767;</span>
+            <span class="gk-check__label">My soul is already surrendered.</span>
+          </label>
+        </div>
+        <div class="tile-cap">Illuminated-manuscript checkboxes</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. ORNAMENT ICONS -->
+  <section class="spec-section">
+    <div class="spec-label">Ornaments &amp; Icons</div>
+    <div class="grid-3">
+      <div class="tile">
+        <svg width="80" height="80" style="color:var(--gold);transition:filter .3s" onmouseover="this.style.filter='drop-shadow(0 0 20px rgba(201,168,76,.55))'" onmouseout="this.style.filter=''"><use href="#rose-window"/></svg>
+        <div class="tile-cap">Rose Window</div>
+      </div>
+      <div class="tile">
+        <svg width="64" height="80" style="color:var(--gold);transition:filter .3s" onmouseover="this.style.filter='drop-shadow(0 0 20px rgba(201,168,76,.55))'" onmouseout="this.style.filter=''"><use href="#fleur"/></svg>
+        <div class="tile-cap">Fleur-de-lis</div>
+      </div>
+      <div class="tile">
+        <svg width="70" height="70" style="color:var(--gold);transition:filter .3s" onmouseover="this.style.filter='drop-shadow(0 0 20px rgba(201,168,76,.55))'" onmouseout="this.style.filter=''"><use href="#quatrefoil"/></svg>
+        <div class="tile-cap">Quatrefoil</div>
+      </div>
+      <div class="tile">
+        <svg width="44" height="44" style="color:var(--gold)"><use href="#tracery-corner"/></svg>
+        <div class="tile-cap">Tracery Corner (TL)</div>
+      </div>
+      <div class="tile">
+        <svg width="40" height="40" style="color:var(--gold);transition:filter .3s" onmouseover="this.style.filter='drop-shadow(0 0 20px rgba(201,168,76,.55))'" onmouseout="this.style.filter=''"><use href="#portcullis"/></svg>
+        <div class="tile-cap">Portcullis</div>
+      </div>
+      <div class="tile">
+        <svg width="70" height="70" style="color:var(--gold-dim)"><use href="#gargoyle"/></svg>
+        <div class="tile-cap">Gargoyle (focus watermark)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. TEXTURES -->
+  <section class="spec-section">
+    <div class="spec-label">Textures — tileable 512×512</div>
+    <div class="grid-3">
+      <div class="tile">
+        <div class="tex-swatch tex-stone-bg" style="width:100%"></div>
+        <div class="tile-cap">Cracked Stone</div>
+      </div>
+      <div class="tile">
+        <div class="tex-swatch tex-parchment-bg" style="width:100%"></div>
+        <div class="tile-cap">Aged Parchment</div>
+      </div>
+      <div class="tile">
+        <div class="tex-swatch tex-glass-bg" style="width:100%"></div>
+        <div class="tile-cap">Leaded Glass</div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /.kit-wrap -->
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="gk-footer">
+  <!-- Arcade crown -->
+  <svg aria-hidden style="position:absolute;inset:0 0 auto 0;width:100%;height:36px;color:rgba(201,168,76,.5)" preserveAspectRatio="none" viewBox="0 0 100 20" fill="none" stroke="currentColor" stroke-width="0.5">
+    <path d="M0,18 L0,9 Q0,1.5 5.6,1.5 Q11.1,1.5 11.1,9 L11.1,18 M11.1,9 Q11.1,1.5 16.7,1.5 Q22.2,1.5 22.2,9 L22.2,18 M22.2,9 Q22.2,1.5 27.8,1.5 Q33.3,1.5 33.3,9 L33.3,18 M33.3,9 Q33.3,1.5 38.9,1.5 Q44.4,1.5 44.4,9 L44.4,18 M44.4,9 Q44.4,1.5 50,1.5 Q55.6,1.5 55.6,9 L55.6,18 M55.6,9 Q55.6,1.5 61.1,1.5 Q66.7,1.5 66.7,9 L66.7,18 M66.7,9 Q66.7,1.5 72.2,1.5 Q77.8,1.5 77.8,9 L77.8,18 M77.8,9 Q77.8,1.5 83.3,1.5 Q88.9,1.5 88.9,9 L88.9,18 M88.9,9 Q88.9,1.5 94.4,1.5 Q100,1.5 100,9 L100,18"/>
+  </svg>
+  <!-- Rose window backdrop -->
+  <svg class="gk-footer__rose" viewBox="0 0 200 200"><use href="#rose-window"/></svg>
+  <div class="gk-footer__body">
+    <div class="gk-footer__cols">
+      <div class="gk-footer__col">
+        <h3>The Gothic Kit</h3>
+        <ul>
+          <li style="color:var(--bone);line-height:1.5;font-style:italic">"From Hell meets<br>high-end editorial."</li>
+        </ul>
+      </div>
+      <div class="gk-divider-column" style="height:auto;align-self:stretch"></div>
+      <div class="gk-footer__col">
+        <h3>Components</h3>
+        <ul>
+          <li>Navigation</li><li>Buttons</li><li>Cards</li>
+          <li>Forms</li><li>Dividers</li>
+        </ul>
+      </div>
+      <div class="gk-divider-column" style="height:auto;align-self:stretch"></div>
+      <div class="gk-footer__col">
+        <h3>Assets</h3>
+        <ul>
+          <li>Corner ornaments</li><li>Ornament icons</li>
+          <li>Tileable textures</li><li>Scrollbar</li>
+        </ul>
+      </div>
+    </div>
+    <div class="gk-footer__bottom">
+      <span>Gothic UI Kit</span>
+      <span>SVG · CSS · Open to the abyss</span>
+    </div>
+  </div>
+  <div class="cross-tiles"></div>
+</footer>
+
+<script>
+/* Checkbox toggle */
+document.querySelectorAll('.gk-check__box').forEach(box => {
+  box.addEventListener('click', () => {
+    const inp = box.closest('.gk-check').querySelector('input');
+    inp.checked = !inp.checked;
+    box.style.borderColor = inp.checked ? 'var(--gold)' : '';
+    box.style.color       = inp.checked ? 'var(--gold)' : '';
+    box.style.boxShadow   = inp.checked ? 'var(--glow)' : '';
+  });
+});
+</script>
+</body>
+</html>

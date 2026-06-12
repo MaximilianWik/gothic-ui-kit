@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" stroke="#c9a84c" stroke-width="2">
+  <!-- Gothic tracery corner — top-left. Rotate 90°/180°/270° for other corners. -->
+  <path d="M5 66 L5 5 L66 5" stroke-width="1.4" opacity="0.4"/>
+  <path d="M5 66 Q5 5 66 5"/>
+  <path d="M5 42 Q5 5 42 5"/>
+  <circle cx="17" cy="17" r="6"   stroke-width="1.8"/>
+  <circle cx="31" cy="11" r="3.6" stroke-width="1.6"/>
+  <circle cx="11" cy="31" r="3.6" stroke-width="1.6"/>
+  <circle cx="5"  cy="66" r="3"   stroke-width="1.5"/>
+  <circle cx="66" cy="5"  r="3"   stroke-width="1.5"/>
+  <circle cx="5"  cy="5"  r="2"   fill="#c9a84c" stroke="none"/>
+</svg>

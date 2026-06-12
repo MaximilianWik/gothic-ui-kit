@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 14" fill="none" stroke="#c9a84c">
+  <!-- Diamond chain — 10 diamonds, tiling horizontally at 28px/diamond -->
+  <line x1="0" y1="7" x2="280" y2="7" stroke-width="0.75" opacity="0.45"/>
+  <path d="M14 2L19 7 14 12 9 7Z"   stroke-width="1"/>
+  <path d="M42 2L47 7 42 12 37 7Z"  stroke-width="1"/>
+  <path d="M70 2L75 7 70 12 65 7Z"  stroke-width="1"/>
+  <path d="M98 2L103 7 98 12 93 7Z" stroke-width="1"/>
+  <path d="M126 2L131 7 126 12 121 7Z" stroke-width="1"/>
+  <path d="M154 2L159 7 154 12 149 7Z" stroke-width="1"/>
+  <path d="M182 2L187 7 182 12 177 7Z" stroke-width="1"/>
+  <path d="M210 2L215 7 210 12 205 7Z" stroke-width="1"/>
+  <path d="M238 2L243 7 238 12 233 7Z" stroke-width="1"/>
+  <path d="M266 2L271 7 266 12 261 7Z" stroke-width="1"/>
+</svg>
